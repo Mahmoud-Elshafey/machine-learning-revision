@@ -1,10 +1,8 @@
 # 🧠 Machine Learning Knowledge Base
 
-<div align="center">
 
 <img src="images/banner_ml.png" width="100%">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![ML](https://img.shields.io/badge/Machine-Learning-green)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
