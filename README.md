@@ -1,7 +1,6 @@
 # 🧠 Machine Learning Knowledge Base
 
 
-<img src="images/banner_ml.png" width="100%">
 
 ![ML](https://img.shields.io/badge/Machine-Learning-green)
 ![Status](https://img.shields.io/badge/Status-Active-success)
